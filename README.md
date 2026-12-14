@@ -2,9 +2,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Prasanna%20Kumar&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Cloud%20%26%20Platform%20Engineering%20%7C%20SRE&descAlignY=58&descSize=16" alt="Prasanna Kumar - DevOps Engineer banner" />
+<img src="./assets/devops-banner.svg" alt="Prasanna Kumar — DevOps, Cloud and SRE banner" width="100%" />
 
-<img src="https://avatars.githubusercontent.com/u/82361113?v=4" width="120" alt="GitHub profile avatar" />
 
 ### Building reliable infrastructure, automated delivery pipelines, and observable platforms.
 
