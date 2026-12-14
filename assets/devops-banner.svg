@@ -1,72 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-<title id="title">Prasanna Kumar — DevOps and Cloud Platform Engineering</title>
-<desc id="desc">Modern dark technology banner with cloud infrastructure, Kubernetes-style connected nodes, and DevOps platform engineering skills.</desc>
+<title id="title">Prasanna Kumar — DevOps, DevSecOps and Cloud Platform Engineering</title>
+<desc id="desc">Modern dark technology banner representing cloud infrastructure, Kubernetes, CI/CD, DevSecOps, and platform engineering.</desc>
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#07111f"/>
-    <stop offset=".52" stop-color="#10294a"/>
-    <stop offset="1" stop-color="#123d58"/>
-  </linearGradient>
-  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#22d3ee"/>
-    <stop offset=".55" stop-color="#60a5fa"/>
-    <stop offset="1" stop-color="#818cf8"/>
-  </linearGradient>
-  <radialGradient id="orb">
-    <stop offset="0" stop-color="#38bdf8" stop-opacity=".28"/>
-    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
-  </radialGradient>
-  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
-    <feGaussianBlur stdDeviation="5" result="blur"/>
-    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-  </filter>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset=".52" stop-color="#10294a"/><stop offset="1" stop-color="#123d58"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#60a5fa"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  <radialGradient id="orb"><stop offset="0" stop-color="#38bdf8" stop-opacity=".28"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-
 <rect width="1280" height="360" rx="24" fill="url(#background)"/>
 <circle cx="1050" cy="160" r="330" fill="url(#orb)"/>
-
-<!-- Subtle technical grid -->
-<g stroke="#93c5fd" stroke-opacity=".09" stroke-width="1">
-  <path d="M0 72H1280M0 144H1280M0 216H1280M0 288H1280"/>
-  <path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360M640 0V360M720 0V360M800 0V360M880 0V360M960 0V360M1040 0V360M1120 0V360M1200 0V360"/>
-</g>
-
-<!-- Connected platform / cloud motif -->
-<g fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".58">
-  <path d="M835 112L950 76L1070 126L1160 76"/>
-  <path d="M835 112L900 220L1030 250L1160 190L1070 126"/>
-  <path d="M950 76L1030 250M1070 126L1160 190"/>
-  <path d="M900 220L835 280M1030 250L1090 310"/>
-</g>
-<g fill="#0b2038" stroke="#67e8f9" stroke-width="2" filter="url(#softGlow)">
-  <circle cx="835" cy="112" r="8"/><circle cx="950" cy="76" r="8"/>
-  <circle cx="1070" cy="126" r="8"/><circle cx="1160" cy="76" r="8"/>
-  <circle cx="900" cy="220" r="8"/><circle cx="1030" cy="250" r="8"/>
-  <circle cx="1160" cy="190" r="8"/><circle cx="835" cy="280" r="6"/>
-  <circle cx="1090" cy="310" r="6"/>
-</g>
-<g fill="#bfdbfe" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5" opacity=".8">
-  <text x="818" y="94">CLOUD</text>
-  <text x="1038" y="105">K8S</text>
-  <text x="1140" y="58">CI/CD</text>
-  <text x="1042" y="278">OBSERVABILITY</text>
-</g>
-
-<!-- Main identity -->
+<g stroke="#93c5fd" stroke-opacity=".09" stroke-width="1"><path d="M0 72H1280M0 144H1280M0 216H1280M0 288H1280"/><path d="M80 0V360M160 0V360M240 0V360M320 0V360M400 0V360M480 0V360M560 0V360M640 0V360M720 0V360M800 0V360M880 0V360M960 0V360M1040 0V360M1120 0V360M1200 0V360"/></g>
+<g fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity=".58"><path d="M835 112L950 76L1070 126L1160 76"/><path d="M835 112L900 220L1030 250L1160 190L1070 126"/><path d="M950 76L1030 250M1070 126L1160 190"/><path d="M900 220L835 280M1030 250L1090 310"/></g>
+<g fill="#0b2038" stroke="#67e8f9" stroke-width="2" filter="url(#softGlow)"><circle cx="835" cy="112" r="8"/><circle cx="950" cy="76" r="8"/><circle cx="1070" cy="126" r="8"/><circle cx="1160" cy="76" r="8"/><circle cx="900" cy="220" r="8"/><circle cx="1030" cy="250" r="8"/><circle cx="1160" cy="190" r="8"/><circle cx="835" cy="280" r="6"/><circle cx="1090" cy="310" r="6"/></g>
+<g fill="#bfdbfe" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="1.5" opacity=".8"><text x="818" y="94">CLOUD</text><text x="1038" y="105">K8S</text><text x="1140" y="58">CI/CD</text><text x="1042" y="278">OBSERVABILITY</text><text x="862" y="244">SECURITY</text></g>
 <rect x="72" y="62" width="54" height="5" rx="2.5" fill="url(#accent)"/>
 <text x="72" y="137" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="700" letter-spacing=".4">PRASANNA KUMAR</text>
-<text x="75" y="184" fill="#7dd3fc" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="1.2">DEVOPS ENGINEER</text>
+<text x="75" y="184" fill="#7dd3fc" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="1.2">DEVOPS  •  DEVSECOPS ENGINEER</text>
 <text x="75" y="220" fill="#dbeafe" font-family="Arial,Helvetica,sans-serif" font-size="18">Cloud Infrastructure  •  Platform Engineering  •  SRE</text>
-<text x="75" y="253" fill="#a9bfd8" font-family="Arial,Helvetica,sans-serif" font-size="15">Automating delivery. Building resilient platforms. Improving reliability.</text>
-
-<!-- Skill tags -->
+<text x="75" y="253" fill="#a9bfd8" font-family="Arial,Helvetica,sans-serif" font-size="15">Automating delivery. Embedding security. Building resilient platforms.</text>
 <g font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
-  <g><rect x="74" y="292" width="88" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="118" y="314" fill="#e0f2fe">AWS</text></g>
-  <g><rect x="174" y="292" width="130" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="239" y="314" fill="#e0f2fe">KUBERNETES</text></g>
-  <g><rect x="316" y="292" width="104" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="368" y="314" fill="#e0f2fe">DOCKER</text></g>
-  <g><rect x="432" y="292" width="104" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="484" y="314" fill="#e0f2fe">JENKINS</text></g>
-  <g><rect x="548" y="292" width="118" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="607" y="314" fill="#e0f2fe">TERRAFORM</text></g>
-  <g><rect x="678" y="292" width="110" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="733" y="314" fill="#e0f2fe">GRAFANA</text></g>
+<g><rect x="74" y="292" width="88" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="118" y="314" fill="#e0f2fe">AWS</text></g>
+<g><rect x="174" y="292" width="130" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="239" y="314" fill="#e0f2fe">KUBERNETES</text></g>
+<g><rect x="316" y="292" width="104" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="368" y="314" fill="#e0f2fe">DOCKER</text></g>
+<g><rect x="432" y="292" width="104" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="484" y="314" fill="#e0f2fe">JENKINS</text></g>
+<g><rect x="548" y="292" width="118" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="607" y="314" fill="#e0f2fe">TERRAFORM</text></g>
+<g><rect x="678" y="292" width="120" height="34" rx="17" fill="#102b49" stroke="#38bdf8" stroke-opacity=".75"/><text x="738" y="314" fill="#e0f2fe">DEVSECOPS</text></g>
 </g>
-<path d="M72 276H790" stroke="url(#accent)" stroke-width="1.5" stroke-opacity=".7"/>
+<path d="M72 276H800" stroke="url(#accent)" stroke-width="1.5" stroke-opacity=".7"/>
 </svg>
