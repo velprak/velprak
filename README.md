@@ -2,10 +2,11 @@
 
 <div align="center">
 
-<img src="./assets/devops-banner.svg" alt="Prasanna Kumar — DevOps, Cloud and SRE banner" width="100%" />
+<img src="./assets/devops-banner.svg" alt="Prasanna Kumar — DevOps, Cloud and Platform Engineering banner" width="100%" />
 
+### DevOps Engineer | Cloud & Platform Engineering | Kubernetes | AWS
 
-### Building reliable infrastructure, automated delivery pipelines, and observable platforms.
+Building reliable infrastructure, automated delivery pipelines, and observable platforms.
 
 [![GitHub](https://img.shields.io/badge/GitHub-velprak-181717?style=for-the-badge&logo=github)](https://github.com/velprak)
 [![Profile Views](https://komarev.com/ghpvc/?username=velprak&style=for-the-badge&color=0e75b6)](https://github.com/velprak)
@@ -16,14 +17,25 @@
 
 ## 👋 About Me
 
-I'm a **DevOps Engineer** focused on cloud infrastructure, Kubernetes platforms, CI/CD automation, and production operations. I enjoy building secure, repeatable deployment workflows and improving reliability through automation and observability.
+I'm a **DevOps Engineer with 4+ years of experience** working across cloud and on-premises infrastructure, container platforms, CI/CD automation, and production operations. My work and hands-on projects focus on deploying and operating microservices, automating software delivery, improving observability, and supporting reliable platform environments.
 
-- ☁️ Working across **AWS and on-premises** environments.
-- ☸️ Building and operating containerized workloads with **Docker and Kubernetes**.
-- 🔁 Automating build, test, security scanning, and delivery pipelines.
-- 📈 Improving platform visibility with metrics, logs, dashboards, and alerts.
-- 🔐 Interested in DevSecOps, supply-chain security, GitOps, and platform engineering.
-- 🌱 Continuously learning **SRE, cloud-native security, and AI-assisted operations**.
+- ☁️ Cloud and infrastructure: **AWS**, Linux, and on-premises environments; foundational Azure knowledge.
+- ☸️ Container platforms: **Docker, Docker Compose, Kubernetes, RKE2, and Amazon EKS**.
+- 🔁 CI/CD and GitOps: **Jenkins, Bitbucket Pipelines, Helm, Helmfile, and Argo CD**.
+- 🏗️ Infrastructure automation: **Terraform and Ansible**.
+- 📈 Observability: **Prometheus, Grafana, Loki, Promtail, and Splunk**.
+- 🔐 DevSecOps: **Trivy, SonarQube, SBOM tooling, container hardening, and security scanning**.
+- 🛠️ Production operations: troubleshooting, ingress and networking, TLS, PostgreSQL operations, backup/restore, and disaster-recovery workflows.
+- 🌱 Currently exploring **SRE practices, platform engineering, Ollama, LLMs, RAG, MCP servers, and AI-assisted operations**.
+
+## 💼 Core Experience
+
+- Deploying and maintaining microservices-based applications in Docker and Kubernetes environments.
+- Working with Kubernetes platform components, ingress, storage, service networking, and Helm-based releases.
+- Building CI/CD workflows for application builds, quality checks, security scans, and deployment automation.
+- Implementing metrics, dashboards, centralized logging, and operational visibility.
+- Supporting production troubleshooting, platform reliability, database operations, and DR planning.
+- Applying DevSecOps practices to container images and software delivery pipelines.
 
 ## 🧰 Technology Stack
 
@@ -43,18 +55,18 @@ I'm a **DevOps Engineer** focused on cloud infrastructure, Kubernetes platforms,
 
 </div>
 
-**Also working with:** Helm, Helmfile, Argo CD, Bitbucket Pipelines, RKE2, EKS, Loki, Promtail, Splunk, Trivy, Syft, SonarQube, and container security practices.
+**Also working with:** Helm, Helmfile, Argo CD, Bitbucket Pipelines, RKE2, EKS, Loki, Promtail, Splunk, Trivy, Syft, SonarQube, Keycloak, HAProxy, and PostgreSQL.
 
-## 🚀 Featured Repositories
+## 🚀 Selected Repositories
 
 | Project | What you'll find |
 |---|---|
 | [devops-checklist](https://github.com/velprak/devops-checklist) | DevOps practices and operational checklists |
 | [tech-vault](https://github.com/velprak/tech-vault) | Technical notes and learning resources |
 | [grafana-promtail-loki-promethus](https://github.com/velprak/grafana-promtail-loki-promethus) | Monitoring and centralized logging stack |
-| [spring-boot-k8s](https://github.com/velprak/spring-boot-k8s) | Spring Boot deployment with Kubernetes |
-| [CICD_Java_gradle_application](https://github.com/velprak/CICD_Java_gradle_application) | Java and Gradle CI/CD project |
-| [argocd](https://github.com/velprak/argocd) | Argo CD and GitOps learning |
+| [shellscript](https://github.com/velprak/shellscript) | Shell scripting examples |
+| [jenkins-sonarqube](https://github.com/velprak/jenkins-sonarqube) | CI/CD and code-quality tooling |
+| [kubernetes-course](https://github.com/velprak/kubernetes-course) | Kubernetes learning and practice |
 
 ## 📊 GitHub Statistics
 
@@ -66,6 +78,12 @@ I'm a **DevOps Engineer** focused on cloud infrastructure, Kubernetes platforms,
 <img src="https://streak-stats.demolab.com?user=velprak&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
+
+## 🎯 Current Learning Focus
+
+**SRE • Platform Engineering • DevSecOps • AI for Operations**
+
+Exploring practical ways to improve reliability, automate infrastructure operations, and build locally hosted AI assistants for DevOps workflows.
 
 ## 🤝 Connect
 
