@@ -2,11 +2,11 @@
 
 <div align="center">
 
-<img src="./assets/devops-banner.svg" alt="Prasanna Kumar — DevOps, Cloud and Platform Engineering banner" width="100%" />
+<img src="./assets/devops-banner.svg" alt="Prasanna Kumar — DevOps, DevSecOps, Cloud and Platform Engineering banner" width="100%" />
 
-### DevOps Engineer | Cloud & Platform Engineering | Kubernetes | AWS
+### DevOps Engineer | DevSecOps | Cloud & Platform Engineering | Kubernetes | AWS
 
-Building reliable infrastructure, automated delivery pipelines, and observable platforms.
+Building secure, reliable infrastructure, automated delivery pipelines, and observable platforms.
 
 [![GitHub](https://img.shields.io/badge/GitHub-velprak-181717?style=for-the-badge&logo=github)](https://github.com/velprak)
 [![Profile Views](https://komarev.com/ghpvc/?username=velprak&style=for-the-badge&color=0e75b6)](https://github.com/velprak)
@@ -17,14 +17,14 @@ Building reliable infrastructure, automated delivery pipelines, and observable p
 
 ## 👋 About Me
 
-I'm a **DevOps Engineer with 4+ years of experience** working across cloud and on-premises infrastructure, container platforms, CI/CD automation, and production operations. My work and hands-on projects focus on deploying and operating microservices, automating software delivery, improving observability, and supporting reliable platform environments.
+I'm a **DevOps Engineer with 4+ years of experience** working across cloud and on-premises infrastructure, container platforms, CI/CD automation, DevSecOps, and production operations. My work and hands-on projects focus on deploying and operating microservices, securing software delivery, improving observability, and supporting reliable platform environments.
 
 - ☁️ Cloud and infrastructure: **AWS**, Linux, and on-premises environments; foundational Azure knowledge.
 - ☸️ Container platforms: **Docker, Docker Compose, Kubernetes, RKE2, and Amazon EKS**.
 - 🔁 CI/CD and GitOps: **Jenkins, Bitbucket Pipelines, Helm, Helmfile, and Argo CD**.
 - 🏗️ Infrastructure automation: **Terraform and Ansible**.
+- 🔐 DevSecOps: **Trivy, SonarQube, Syft SBOM, vulnerability scanning, container image hardening, and secure CI/CD practices**.
 - 📈 Observability: **Prometheus, Grafana, Loki, Promtail, and Splunk**.
-- 🔐 DevSecOps: **Trivy, SonarQube, SBOM tooling, container hardening, and security scanning**.
 - 🛠️ Production operations: troubleshooting, ingress and networking, TLS, PostgreSQL operations, backup/restore, and disaster-recovery workflows.
 - 🌱 Currently exploring **SRE practices, platform engineering, Ollama, LLMs, RAG, MCP servers, and AI-assisted operations**.
 
@@ -32,10 +32,10 @@ I'm a **DevOps Engineer with 4+ years of experience** working across cloud and o
 
 - Deploying and maintaining microservices-based applications in Docker and Kubernetes environments.
 - Working with Kubernetes platform components, ingress, storage, service networking, and Helm-based releases.
-- Building CI/CD workflows for application builds, quality checks, security scans, and deployment automation.
+- Building CI/CD workflows for application builds, code-quality checks, dependency and container vulnerability scans, SBOM generation, and deployment automation.
+- Applying DevSecOps practices such as image hardening, security gates, and shifting security checks earlier in the delivery lifecycle.
 - Implementing metrics, dashboards, centralized logging, and operational visibility.
 - Supporting production troubleshooting, platform reliability, database operations, and DR planning.
-- Applying DevSecOps practices to container images and software delivery pipelines.
 
 ## 🧰 Technology Stack
 
@@ -55,7 +55,9 @@ I'm a **DevOps Engineer with 4+ years of experience** working across cloud and o
 
 </div>
 
-**Also working with:** Helm, Helmfile, Argo CD, Bitbucket Pipelines, RKE2, EKS, Loki, Promtail, Splunk, Trivy, Syft, SonarQube, Keycloak, HAProxy, and PostgreSQL.
+**DevSecOps & Security:** Trivy, Syft, SonarQube, OWASP Dependency-Check, container image hardening, vulnerability scanning, SBOM, and secure pipeline practices.
+
+**Also working with:** Helm, Helmfile, Argo CD, Bitbucket Pipelines, RKE2, EKS, Loki, Promtail, Splunk, Keycloak, HAProxy, and PostgreSQL.
 
 ## 🚀 Selected Repositories
 
@@ -83,7 +85,7 @@ I'm a **DevOps Engineer with 4+ years of experience** working across cloud and o
 
 **SRE • Platform Engineering • DevSecOps • AI for Operations**
 
-Exploring practical ways to improve reliability, automate infrastructure operations, and build locally hosted AI assistants for DevOps workflows.
+Exploring practical ways to improve reliability, embed security into CI/CD pipelines, automate infrastructure operations, and build locally hosted AI assistants for DevOps workflows.
 
 ## 🤝 Connect
 
@@ -91,7 +93,7 @@ Exploring practical ways to improve reliability, automate infrastructure operati
 
 <div align="center">
 
-*Automate the repeatable. Observe the important. Improve continuously.*
+*Automate the repeatable. Secure every stage. Observe the important. Improve continuously.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=100&section=footer" alt="Decorative footer banner" />
 
